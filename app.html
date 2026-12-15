@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html>
+    <link rel="stylesheet" href="styles.css">
+
+    <div id="rules">
+    <p>
+  You are given a category and a target number <code>n</code>. Your goal is to
+  list <code>n</code> elements of that category, using only the letters in
+  your letter bank.
+</p>
+
+<p>
+  Your letter bank will begin empty (except for spaces). When you press
+  <strong>Start</strong>, letters will be added to your bank one by one
+  until you press <strong>Lock</strong> or until all letters have appeared.
+  Once you press <strong>Lock</strong>, you may begin typing answers.
+</p>
+
+<p>Winning and placement are determined by the following tiebreakers, in order:</p>
+
+<ol>
+  <li>The person who submits the target number (<code>n</code>) of elements.</li>
+  <li>Among those, the person with the smallest word bank.</li>
+  <li>Among those, the person who submitted their last element earliest.</li>
+  <li>The person who submits the most elements.</li>
+  <li>Among those, the person with the smallest word bank.</li>
+  <li>Among those, the person who submitted their last element earliest (not yet supported).</li>
+  <li>rps</li>
+</ol></div>
+
+    <div id="category">Category: Mohs scale elements</div>
+    <div id="codeC">
+        Code: <span id="code"></span>
+    </div>
+
+    <button id="start">Start</button>
+
+    <button id="lock" class="hidden">Lock</button>
+
+    <form id="entry" class="hidden">
+        <input id=user-input name=user-input type="text">
+        <input type="submit"></input>
+    </form>
+    <button id="give-up" class="hidden">Give up</button>
+
+
+    <div id="letters"></div>
+
+    <table id="submissions"></table>
+
+    <div id="scoreC">
+        Score: <span id="score" data-score="0">0</span>
+    </div>
+
+    <div id="outcome"></div>
+
+    <div id="timerC" class="hidden">
+    Time: <span id="timer"></span>
+    </div>
+
+
+
+    <script src=main.js></script>
+
+</html>
+
+
+
